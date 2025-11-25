@@ -20,13 +20,7 @@ Error handling for no internet, timeouts, and empty responses
 Clean UI + responsive layout
 
 ## 🎥 Demo Video
-
-<p align="center">
-  <video width="500" controls>
-    <source src="video/example_video.mp4" type="video/mp4">
-    Your browser does not support the video tag.
-  </video>
-</p>
+![demo](https://github.com/josephtossi/audi_assessment/blob/main/video/example_video.mp4)
 
 ### **Start the application**
 ```bash
